@@ -1,0 +1,262 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.col-6 {
+  width: 50%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.container {
+  max-width: 1075px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.orange-line {
+  width: 94px;
+  height: 7px;
+  background-color: #fc724d;
+}
+
+.heading {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 50px;
+  letter-spacing: 0.2px;
+  color: #252b42;
+  margin-top: 35px;
+}
+
+.paragraph {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  color: #737373;
+  margin-top: 35px;
+}
+
+.learn-more {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+  margin-top: 35px;
+}
+
+.link {
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+  font-weight: 700;
+  color: #fc724d;
+}
+
+.box {
+  width: 70px;
+  height: 76px;
+  border-radius: 10px;
+  background-color: #b6d7ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 35px;
+  margin-left: 40px;
+}
+
+h5 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  line-height: 24px;
+  color: #252b42;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+.cards {
+  background-color: white;
+  display: flex;
+  gap: 24px;
+}
+
+.booking {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  display: flex;
+}
+
+.book-now {
+  box-shadow: 0px 13px 19px 0px #00000012;
+  background-color: white;
+  transition: all 600ms ease-in-out;
+}
+
+.cancer-online {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cancer {
+  box-shadow: 0px 13px 19px 0px #00000012;
+  background-color: white;
+  transition: all 600ms ease-in-out;
+}
+
+.online {
+  box-shadow: 0px 13px 19px 0px #00000012;
+  background-color: white;
+  transition: all 600ms ease-in-out;
+}
+
+.danger-line {
+  width: 50px;
+  height: 2px;
+  background-color: #e74040;
+  margin-top: 20px;
+  margin-left: 40px;
+  transition: all 600ms ease-in;
+}
+
+.card-para {
+  color: #737373;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-weight: 400;
+  margin-top: 20px;
+  margin-left: 40px;
+  margin-bottom: 35px;
+}
+a {
+  color: #fc724d;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+  transition: all 400ms ease-in-out;
+}
+.cancer:hover {
+  transform: translate(3px);
+  box-shadow: 0px 10px 35px 5px #00000012;
+}
+.online:hover {
+  transform: translate(3px);
+  box-shadow: 0px 10px 35px 5px #00000012;
+}
+.book-now:hover {
+  transform: translate(3px);
+  box-shadow: 0px 10px 35px 5px #00000012;
+}
+a:hover {
+  color: #252b42;
+  font-size: 16px;
+}
+.cancer:hover .danger-line {
+  background-color: #0061ff;
+}
+.online:hover .danger-line {
+  background-color: #0061ff;
+}
+.book-now:hover .danger-line {
+  background-color: #0061ff;
+}
+
+@media (max-width: 768px) {
+  .row {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .cards {
+    display: block;
+  }
+  .book-now {
+    margin-top: 24px;
+  }
+  .col-6 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .learn-more {
+    margin-bottom: 20px;
+  }
+  .card-para {
+    font-size: 13px;
+  }
+}
+@media (max-width: 475px) {
+  .cards {
+    display: block;
+  }
+  .row {
+    align-items: normal;
+  }
+  .cancer {
+    width: 200px;
+  }
+  .learn-more {
+    margin-bottom: 25px;
+  }
+  .online {
+    width: 200px;
+  }
+  .booking {
+    width: 200px;
+    margin-top: 24px;
+  }
+  .heading {
+    font-size: 30px;
+    width: 300px;
+    margin-top: 25px;
+  }
+  .paragraph {
+    margin-top: 25px;
+  }
+  .learn-more {
+    margin-top: 25px;
+  }
+}
+@media (max-width: 375px) {
+  .paragraph {
+    line-height: normal;
+    letter-spacing: normal;
+  }
+}
+@media (max-width: 320px) {
+  .heading {
+    font-size: 28px;
+    margin-top: 20px;
+  }
+  .paragraph {
+    width: 250px;
+    margin-top: 20px;
+  }
+  .learn-more {
+    margin-top: 20px;
+  }
+}
